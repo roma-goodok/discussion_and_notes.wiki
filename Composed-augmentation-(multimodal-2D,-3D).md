@@ -1,6 +1,4 @@
-<body>
-  <p style="color:red;">WIP/draft</p>
-</body>
+* Draft! Work in progress....scraps of ideas and observations
 
 
 ## Libraries
