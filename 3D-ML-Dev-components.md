@@ -4,8 +4,7 @@ Solution: consider to re-use existing tools or bring 3d-party
 
 ## ML Project pipe-line
 ![](https://miro.medium.com/max/700/1*3FQbrDoP1w1oibNPj9YeDw.png)
-image source: 
-https://towardsdatascience.com/the-data-science-workflow-43859db0415
+image source: [link](https://towardsdatascience.com/the-data-science-workflow-43859db0415)
 
 ## 3D ML dev framework Scope: 
 
