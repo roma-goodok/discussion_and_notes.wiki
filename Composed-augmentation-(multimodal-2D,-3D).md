@@ -34,6 +34,20 @@ Can be controlled by dict('target key', 'type'):
 https://github.com/albumentations-team/albumentations_examples/blob/master/notebooks/example_multi_target.ipynb
 https://github.com/albumentations-team/albumentations/issues/422
 
+
+# Multi modal (synchronised or not) transforms
+
+
+MONAI plans ([link](https://github.com/Project-MONAI/MONAI/wiki/Developer-Guide-Transforms))
+```
+
+(WIP) generic adaptors that harmonize various interfaces across:
+
+vanilla transform
+dictionary-based transform
+data transform in other packages (such as torchvision)
+```
+
 # Synchronized custom transform (e.g. 2D + 3D horizontal flipping)
 for example - img0 = left view image, img1 = front view image, img2 = right view image
 Apply horizontal flip transform:  img0 = img2; img2 = img1; 
