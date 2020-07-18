@@ -12,11 +12,15 @@
 Requirements
 
 - NN type: U-Net, to test UpScale and deconvolutions.
-- task: segmentation.
+- task: and/or
+   - segmentation (classify points)
+   - detection (detect boxes and classes)
 - possibility of implementation the models with the same layers, number of parametres for every engines.
 
 Candidates or baselines
 
+- [votenet](https://github.com/facebookresearch/votenet)
+   - task: detection
 
 ### Dataset
 
