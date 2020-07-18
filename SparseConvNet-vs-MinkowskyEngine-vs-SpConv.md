@@ -1,5 +1,45 @@
 
+## Engines
+
 - SparseConvNet -  https://github.com/facebookresearch/SparseConvNet 
 - MinkowskyEngine - https://github.com/NVIDIA/MinkowskiEngine
 - SpConv - https://github.com/traveller59/spconv
 
+## Choosing
+
+### Model
+
+Requirements
+
+- NN type: U-Net, to test UpScale and deconvolutions.
+- task: segmentation.
+- possibility of implementation the models with the same layers, number of parametres for every engines.
+
+Candidates or baselines
+
+
+### Dataset
+
+Requirements
+
+- Simple and well described for downloading, deployment, 
+
+Candidates
+- scannet
+- sunrgbd
+
+
+### Transformations, augmentation
+
+Requirements
+
+- the same for every experiments (except for technical transformation for the Inputlayer respectively to engines)
+
+
+### ML train engine and routines
+
+Candidates
+
+- pytorch-lightning  (training)
+- hydra (configurations)
+- loggers (Neptune)
