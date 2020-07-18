@@ -29,7 +29,7 @@ Requirements
 - Simple and well described for downloading, deployment, 
 
 Candidates
-- scannet
+- scannet (https://github.com/nicolas-chaulet/torch-points3d/tree/master/scripts/datasets)
 - sunrgbd
 
 
