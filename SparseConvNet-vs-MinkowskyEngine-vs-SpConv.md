@@ -34,6 +34,7 @@ Candidates
 Requirements
 
 - the same for every experiments (except for technical transformation for the Inputlayer respectively to engines)
+- configuration and description e.g. [mmdetection-albumentation](https://github.com/open-mmlab/mmdetection/blob/master/configs/albu_example/mask_rcnn_r50_fpn_albu_1x_coco.py)
 
 
 ### ML train engine and routines
