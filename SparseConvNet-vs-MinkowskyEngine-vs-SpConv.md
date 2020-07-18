@@ -40,6 +40,7 @@ Requirements
 
 Candidates
 
-- pytorch-lightning  (training)
-- hydra (configurations)
-- loggers (Neptune)
+- [pytorch-lightning](https://github.com/PyTorchLightning/pytorch-lightning)  (training)
+- [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) (training, config)
+- [hydra](https://hydra.cc/) (config)
+- loggers ([Neptune](https://neptune.ai/))
