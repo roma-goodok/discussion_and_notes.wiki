@@ -49,3 +49,4 @@ Candidates
 - [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) (training, config)
 - [hydra](https://hydra.cc/) (config)
 - loggers ([Neptune](https://neptune.ai/))
+- https://github.com/nicolas-chaulet/torch-points3d/blob/master/torch_points3d/models/segmentation/minkowski.py
