@@ -72,3 +72,21 @@ https://github.com/open-mmlab/mmdetection/commit/d88ad8fc32a6cce46c72619a16b8522
 
 # Example of integration (catalyst + Kornia GPU augmentation)
 https://github.com/catalyst-team/catalyst/pull/862/commits/7d170399d3ec7c0c51d952815d65492cbc69be11
+
+# Example of integration MONAI + transforms from other libs:
+https://github.com/Project-MONAI/MONAI/blob/master/examples/notebooks/integrate_3rd_party_transforms.ipynb
+https://github.com/Project-MONAI/MONAI/blob/master/monai/transforms/adaptors.py
+```
+transform = Compose(monai_transforms + [
+    itk_transforms,
+    # add another dim as BatchGenerator and Rising expects shape [B, C, H, W, D]
+    AddChanneld(keys=['image', 'label']),
+    adaptor(batch_generator_transforms, {'image': 'image'}),
+    ToTensord(keys=['image', 'label']),
+    adaptor(rising_transforms, {'image': 'image', 'label': 'label'}),
+    # squeeze shape from [B, C, H, W, D] to [C, H, W, D] for TorchIO transforms
+    SqueezeDimd(keys=['image', 'label'], dim=0),
+    adaptor(torchio_transforms, 'image', {'image': 'data'})
+])
+```
+```
