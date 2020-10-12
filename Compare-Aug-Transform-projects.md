@@ -1,9 +1,11 @@
 
-Before links:
+#### Before links:
 - https://github.com/roma-goodok/discussion_and_notes/wiki/3D-ML-Dev-components
 - https://github.com/roma-goodok/discussion_and_notes/wiki/Composed-augmentation-(multimodal-2D,-3D)
 - https://github.com/roma-goodok/torchrelay_dev/wiki/Sources-of-ideas
 
+
+### Sorces
 
 - kaolin
 https://github.com/NVIDIAGameWorks/kaolin
@@ -39,13 +41,21 @@ https://github.com/Project-MONAI/MONAI
 - torch-points3d
 https://github.com/nicolas-chaulet/torch-points3d
 
+### Features
 
+- Data (PC/ Mesh)
+- Transforms
+- Conversion (Mesh to PC, Volume and so on)
+- IO (read files, load datasets, to tensor cpu/gpu, bathes)
+- Architectural Features ( Interface, Random Transform, Base Item)
 
-Data (PC/ Mesh)
- Transforms
- Conversion
- IO
-Особенности архитектуры - Interface (Random Transform, Base Item)
+### Around
+ - Example of task of transformations 
+ - Example of dataset
+ - Example of model
 
+#### Conclusions
 
-
+1. Choise base project (e.g. MONAI)
+2. Use adaptors for transforms (2D and 3D)
+3. Use third-party IO conversion routines
