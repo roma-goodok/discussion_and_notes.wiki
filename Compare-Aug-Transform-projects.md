@@ -17,7 +17,7 @@
 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | | |
 | [Det3D](https://github.com/poodarchu/Det3D) | | |
 | [MONAI](https://github.com/Project-MONAI/MONAI) | volumetric | [tutorials](https://github.com/Project-MONAI/tutorials) | |
-| [torchvision](https://github.com/pytorch/pytorch) | | |
+| [torchvision](https://github.com/pytorch/vision) | | |
 | [imgaug](https://github.com/aleju/imgaug) | 2D images | |
 | [torch-points3d](https://github.com/nicolas-chaulet/torch-points3d) | Point Cloud | |
 | [detectron2](https://github.com/facebookresearch/) | 2D images? | |
