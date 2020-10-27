@@ -23,6 +23,8 @@
 | [detectron2](https://github.com/facebookresearch/detectron2) | 2D images? | |
 
 
+[transforms_classification](https://github.com/goodok/transforms_templates/tree/main/transforms_templates/docs/transforms_classification)
+
 
 ### Features
 
