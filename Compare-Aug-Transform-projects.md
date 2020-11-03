@@ -10,16 +10,17 @@
 | Project | Datatypes | Urls | Features | 
 | -------------------|--------|  ---- | --- |
 | [kaolin](https://github.com/NVIDIAGameWorks/kaolin) |  | | |
-| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  Mesh | | diff rendering, packed batches <br /> (to model on GPU) |
+| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  mesh, points cloud | | diff rendering, packed batches <br /> (to model on GPU) |
 | [albumentation (2D)](https://github.com/albumentations-team/albumentations) | 2D images | [examples](https://github.com/albumentations-team/albumentations_examples) | |
 | [torchio](https://github.com/fepegar/torchio) | volumetric | |
-| [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | | |
+| [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | points cloud + 2D images | |
 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | | |
 | [Det3D](https://github.com/poodarchu/Det3D) | | |
-| [MONAI](https://github.com/Project-MONAI/MONAI) | volumetric | [tutorials](https://github.com/Project-MONAI/tutorials) | |
+| [MONAI](https://github.com/Project-MONAI/MONAI) | volumetric, 2D images | [tutorials](https://github.com/Project-MONAI/tutorials) | |
 | [torchvision](https://github.com/pytorch/vision) | | |
 | [imgaug](https://github.com/aleju/imgaug) | 2D images | |
-| [torch-points3d](https://github.com/nicolas-chaulet/torch-points3d) | Point Cloud | |
+| [torch-points3d](https://github.com/nicolas-chaulet/torch-points3d) | points cloud | |
+| [pytorch_geometric](https://github.com/rusty1s/pytorch_geometric) | meshes, graphs | |
 | [detectron2](https://github.com/facebookresearch/detectron2) | 2D images? | |
 
 
