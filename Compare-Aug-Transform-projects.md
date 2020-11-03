@@ -10,7 +10,7 @@
 | Project | Datatypes | Urls | Features | 
 | -------------------|--------|  ---- | --- |
 | [kaolin](https://github.com/NVIDIAGameWorks/kaolin) |  | | |
-| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  mesh, points cloud | | diff rendering, packed batches <br /> (to model on GPU) |
+| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  mesh, points cloud | | diff rendering, packed batches <br /> (to model on GPU); [packed batches](https://github.com/facebookresearch/pytorch3d/blob/master/docs/notes/batching.md) |
 | [albumentation (2D)](https://github.com/albumentations-team/albumentations) | 2D images | [examples](https://github.com/albumentations-team/albumentations_examples) | |
 | [torchio](https://github.com/fepegar/torchio) | volumetric | |
 | [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | points cloud + 2D images | |
