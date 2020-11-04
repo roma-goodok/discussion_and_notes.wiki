@@ -10,7 +10,7 @@
 | Project | Datatypes | Urls | Features | 
 | -------------------|--------|  ---- | --- |
 | [kaolin](https://github.com/NVIDIAGameWorks/kaolin) |  | | |
-| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  mesh, points cloud | | diff rendering, packed batches <br /> (to model on GPU); [packed batches](https://github.com/facebookresearch/pytorch3d/blob/master/docs/notes/batching.md) |
+| [pytorch3d](https://github.com/facebookresearch/pytorch3d/) |  mesh, points cloud | | diff rendering, packed batches <br /> (to model on GPU); [packed batches](https://github.com/facebookresearch/pytorch3d/blob/master/docs/notes/batching.md); [class Meshes](https://github.com/facebookresearch/pytorch3d/blob/abd390319c83077686d1f1f5cd5ea126088724ec/pytorch3d/structures/meshes.py#L10)  |
 | [albumentation (2D)](https://github.com/albumentations-team/albumentations) | 2D images | [examples](https://github.com/albumentations-team/albumentations_examples); [multi-tasking](https://medium.com/pytorch/multi-target-in-albumentations-16a777e9006e); ["multi-modal compose"](https://github.com/albumentations-team/albumentations/blob/master/albumentations/core/composition.py#L120)| |
 | [torchio](https://github.com/fepegar/torchio) | volumetric | |
 | [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | points cloud + 2D images | |
